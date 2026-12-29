@@ -1,0 +1,6 @@
+{
+  "name": "달콤공방 - 수제 쿠키 공방",
+  "description": "매일 아침 프랑스산 발효 버터로 구워내는 수제 쿠키 공방 달콤공방의 공식 랜딩 페이지입니다.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
